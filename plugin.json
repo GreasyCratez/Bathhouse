@@ -1,0 +1,28 @@
+{
+  "name": "Bathhouse",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Bths",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Bathhouse",
+  "knobs": [
+    { "parameter": 1, "label": "Mix" },
+    { "parameter": 9, "label": "Regen" },
+    { "parameter": 6, "label": "Int 1" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "LPF" },
+    { "parameter": 2, "label": "Glide" },
+    { "parameter": 10, "label": "Int 2" }
+  ],
+  "file32": "VST/bathhouse-arm32.so",
+  "file64": "VST/bathhouse-arm64.so",
+  "description": "Analog-style bucket-brigade delay that pitch-shifts its repeats in steps: a base echo, then up to two intervals (fourths, fifths, octaves) that the delay clock steps through with glide, regen that stacks the shifts into harmonies, an LFO mode, ramping and 16 dip switches. Modelled on the Thermae, every control on the pedal's own MIDI CC values.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
