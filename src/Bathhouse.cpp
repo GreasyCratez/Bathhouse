@@ -481,7 +481,7 @@ private:
         prog("Bent: Wet Fingers", { { kBend, 1 }, { kBWobble, 70 }, { kBCross, 40 }, { kInt1, I(8) }, { kRegen, 60 } });
         prog("Bent: Leaky Tub", { { kBend, 1 }, { kBLeak, 90 }, { kBStarve, 30 }, { kBComp, 0 }, { kInt1, I(3) }, { kRegen, 56 } });
         prog("Bent: Clock Ghosts", { { kBend, 1 }, { kBWhine, 80 }, { kBSkip, 70 }, { kInt1, I(9) }, { kInt2, I(2) }, { kRegen, 56 } });
-        prog("Bent: Drain Pump", { { kBend, 1 }, { kBComp, 2 }, { kBStarve, 0 }, { kBSkip, 30 }, { kInt1, I(2) }, { kRegen, 28 } });
+        prog("Bent: Drain Pump", { { kBend, 1 }, { kBComp, 2 }, { kBStarve, 0 }, { kBSkip, 30 }, { kInt1, I(2) }, { kRegen, 28 }, { kLevel, 74 } });
     }
 
     bath::Engine engine_;
