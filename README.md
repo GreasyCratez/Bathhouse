@@ -127,4 +127,4 @@ MIT ([LICENSE](LICENSE)). All DSP is original. Fonts: Barlow Semi Condensed and 
 ## Changes
 
 - **0.1.0** First release.
-- **0.1.1 (2026-12-06)** level-matched against bypass (trims only: Bent: Drain Pump LEVEL 74); not installed. Runaway is self-oscillating, exempt.
+- **0.1.1 (2026-12-06)** Level-matched: switching it on no longer jumps in volume against the dry signal (Bent: Drain Pump LEVEL 74). Runaway is self-oscillating, exempt.
