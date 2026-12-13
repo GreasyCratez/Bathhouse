@@ -7,7 +7,7 @@
 // This file feeds the engine, decides the base time (TIME knob, tap tempo or the MPC's tempo), runs ramping /
 // expression on the knobs the dips pick, handles the two preset slots of the preset toggle, and formats the values.
 //
-// Threads: built the MoodRing 0.1.3 / GenLoss way. Bathhouse never calls the host, never writes its own parameters and
+// Threads: built the MoodRing 0.1.3 / GenLoss way. Bathhouse never calls the host (the exception: a short report after a preset pick, see gc_preset_report.h), never writes its own parameters and
 // starts no threads:
 //   * LEDs are drawn by the skin straight from the footswitch parameters.
 //   * TAP, SAVE L and SAVE R act on any change of their parameter (each touch flips it), so nothing has to reset them.
@@ -20,6 +20,7 @@
 // parameter values are the pedal's CC values; docs/CC-MAP.md shows how to drive the real pedal from an MPC MIDI track.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "bath_engine.h"
 #include "bath_params.h"
 
@@ -339,7 +340,7 @@ private:
         i.name = "Bathhouse";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('B', 't', 'h', 's');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 1020;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -508,4 +509,4 @@ private:
     std::atomic<int> stage_{ kStageIdle };
 };
 
-MPC_PLUGIN_ENTRY(Bathhouse)
+GC_PLUGIN_ENTRY(Bathhouse)

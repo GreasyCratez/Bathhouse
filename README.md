@@ -131,3 +131,4 @@ MIT ([LICENSE](LICENSE)). All DSP is original. Fonts: Barlow Semi Condensed and 
 
 - **0.1.0** First release.
 - **0.1.1 (2026-12-06)** Level-matched: switching it on no longer jumps in volume against the dry signal (Bent: Drain Pump LEVEL 74). Runaway is self-oscillating, exempt.
+- **0.1.2 (2026-12-12)** Picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
