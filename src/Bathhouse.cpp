@@ -340,7 +340,7 @@ private:
         i.name = "Bathhouse";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('B', 't', 'h', 's');   // == "uid" in plugin.json
-        i.version = 1020;
+        i.version = 1030;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
