@@ -84,3 +84,12 @@ bit-identical to the stock path.
 * TAP and SAVE act on any change of their parameter.
 * prepare and reset only raise a flag; the audio thread resets the engine at the start of the next block.
 * setState stages the values; the audio thread applies them.
+
+## 3D face (0.2.0, 2026-12-22)
+
+Skin only; `skins/Q-Links.json` is byte-identical to 0.1.3's. PEDAL and HIDDEN are one baked page: `tools/face3d.py` holds the
+artwork and the flat positions, `tools/stomp3d/` is the family kit (its README has the loop), `tools/chassis/` the checked-in
+results. Re-bake with `python tools/stomp3d/bake.py` (Blender 5.1); `build_all.py` never needs Blender.
+INT 1 and INT 2 are 62 px knobs (the others on the pedal 82, on the hidden panel 76), so every interval name of their rings stays readable. One physical LED over TAP shows
+SLOWDOWN (green) and HOLD (red); HOLD is a real key. The BYPASS pair for MOTOBYP shares one rendered switch and LED (`twin` in the table).
+The Greasy.wtf mark stands on the hidden panel, where it has room to be read.

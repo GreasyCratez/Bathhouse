@@ -106,6 +106,7 @@ From [tested.json](tested.json):
 | 0.1.0 | MPC Key 61 | 3.10.1.12 | 2026-12-05 |
 | 0.1.1 | MPC Key 61 | 3.10.1.12 | 2026-12-06 |
 | 0.1.3 | MPC Key 61 | 3.11.0.12 | 2026-12-20 |
+| 0.2.0 | MPC Key 61 | 3.11.0.12 | 2026-12-22 |
 
 The Key 61 ran this same build under the version number 0.1.2, before the bump to 0.1.3 (0.1.3 changes only the BENT page's logo).
 Not tested on a 64-bit MPC or on the MPC Sample.
@@ -135,3 +136,4 @@ MIT ([LICENSE](LICENSE)). All DSP is original. Fonts: Barlow Semi Condensed and 
 - **0.1.1 (2026-12-06)** Level-matched: switching it on no longer jumps in volume against the dry signal (Bent: Drain Pump LEVEL 74). Runaway is self-oscillating, exempt.
 - **0.1.2 (2026-12-12)** Picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 - **0.1.3 (2026-12-20)** BENT page: the Greasy.wtf mark replaces the old crate logo. Sound, parameters, Q-Links unchanged.
+- **0.2.0 (2026-12-22)** The PEDAL and HIDDEN pages in 3D: the pedal and its hidden-options panel on a wooden desk, turned metal knobs, bigger print, glass value windows. Sound, parameters, Q-Links unchanged.
